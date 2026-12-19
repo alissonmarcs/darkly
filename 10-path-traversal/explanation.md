@@ -4,7 +4,7 @@ Path traversal is a vulnerability where user input can reach the API's filesyste
 
 ## Remediation
 
-The server must not pass user-supplied input to the filesystem API. It should validate the input, append it to the base directory to make a canonical path and check that the canonical path starts with the expected base directory.
+The server must not pass user-supplied input to the filesystem API. It should validate the input, validate the name of the file against an allowlist, append it to the base directory to make a canonical path and check that the canonical path starts with the expected base directory.
 
 ## Links
 
